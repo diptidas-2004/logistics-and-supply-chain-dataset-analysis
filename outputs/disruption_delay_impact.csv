@@ -1,0 +1,6 @@
+disruption_type,shipments,avg_delay_days,sla_met_pct,avg_customs_hrs
+Port Congestion,214,5.14,0.0,13.57
+Customs Hold,155,3.97,0.0,12.49
+Carrier Shortage,106,3.3,0.0,12.53
+Weather,154,2.7,7.14,13.25
+No Disruption,2571,0.83,67.64,11.54

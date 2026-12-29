@@ -1,0 +1,12 @@
+{
+  "rows": 3200,
+  "columns": 15,
+  "missing_values": 0,
+  "overall_sla_met_pct": 54.69,
+  "avg_delay_days": 1.44,
+  "top_disruption_driver": "Port Congestion",
+  "top_disruption_delay_days": 5.14,
+  "no_disruption_delay_days": 0.83,
+  "total_damage_claims_usd": 67874.37,
+  "mode_delay_anova_p": 1.232326386133413e-34
+}

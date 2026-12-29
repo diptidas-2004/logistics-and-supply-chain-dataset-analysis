@@ -1,0 +1,5 @@
+shipping_mode,shipments,avg_cost_per_kg,avg_delay_days,sla_met_pct,total_claims_usd
+Rail,524,1.26,0.91,69.47,6900.21
+Road,746,1.86,1.18,62.6,19040.49
+Air,700,6.49,1.39,53.29,25211.7
+Ocean,1230,0.73,1.87,44.39,16721.97
