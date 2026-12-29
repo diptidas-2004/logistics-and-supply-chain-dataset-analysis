@@ -57,3 +57,8 @@ python -m src.generate_data
 python -m src.analyze
 python -m pytest -v
 ```
+---
+
+## My GitHub Profile
+
+GitHub: https://github.com/diptidas-2004
